@@ -1,16 +1,16 @@
 :root {
-  --bg-0: #05070d;
-  --bg-1: #0a0f1e;
-  --bg-2: #0f1730;
+  --bg-0: #0d0705;
+  --bg-1: #1a0d09;
+  --bg-2: #2e130c;
   --card-bg: rgba(255, 255, 255, 0.035);
-  --card-border: rgba(120, 160, 255, 0.14);
-  --blue-1: #3b82f6;
-  --blue-2: #60a5fa;
-  --blue-glow: #2563eb;
-  --cyan: #22d3ee;
-  --text-0: #eef2ff;
-  --text-1: #b7c1dc;
-  --text-2: #7d88a8;
+  --card-border: rgba(255, 150, 90, 0.16);
+  --blue-1: #f0562b;
+  --blue-2: #ff8a4c;
+  --blue-glow: #c8380f;
+  --cyan: #ffb703;
+  --text-0: #fdf1ea;
+  --text-1: #dcbfae;
+  --text-2: #a88b78;
   --radius: 16px;
   --max-width: 1180px;
 }
@@ -47,8 +47,8 @@ body {
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(ellipse at 20% 0%, rgba(59, 130, 246, 0.16), transparent 55%),
-    radial-gradient(ellipse at 85% 25%, rgba(34, 211, 238, 0.10), transparent 50%),
+    radial-gradient(ellipse at 20% 0%, rgba(240, 86, 43, 0.16), transparent 55%),
+    radial-gradient(ellipse at 85% 25%, rgba(255, 183, 3, 0.10), transparent 50%),
     linear-gradient(180deg, var(--bg-0) 0%, var(--bg-1) 45%, var(--bg-0) 100%);
 }
 #bg-canvas { width: 100%; height: 100%; display: block; opacity: 0.7; }
@@ -107,7 +107,7 @@ body {
   border-radius: 999px;
   background: linear-gradient(90deg, var(--blue-1), var(--blue-2));
   color: #fff !important;
-  box-shadow: 0 0 0 1px rgba(255,255,255,0.08) inset, 0 8px 20px -8px rgba(59,130,246,0.7);
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.08) inset, 0 8px 20px -8px rgba(240, 86, 43,0.7);
 }
 .nav-toggle { display: none; }
 
@@ -179,9 +179,9 @@ h1 {
 .btn-primary {
   background: linear-gradient(90deg, var(--blue-1), var(--cyan));
   color: #051019;
-  box-shadow: 0 12px 30px -10px rgba(59, 130, 246, 0.6);
+  box-shadow: 0 12px 30px -10px rgba(240, 86, 43, 0.6);
 }
-.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -8px rgba(59, 130, 246, 0.8); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -8px rgba(240, 86, 43, 0.8); }
 .btn-ghost {
   color: var(--text-0);
   border-color: rgba(255,255,255,0.16);
@@ -200,7 +200,7 @@ h1 {
   position: absolute;
   inset: 8%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(59,130,246,0.25), transparent 70%);
+  background: radial-gradient(circle, rgba(240, 86, 43,0.25), transparent 70%);
   filter: blur(30px);
   z-index: -1;
 }
@@ -259,7 +259,7 @@ h1 {
 
 /* Sections */
 .section { padding: 110px 0; }
-.section-alt { background: linear-gradient(180deg, transparent, rgba(59,130,246,0.045), transparent); }
+.section-alt { background: linear-gradient(180deg, transparent, rgba(240, 86, 43,0.045), transparent); }
 .section-title {
   font-size: clamp(1.7rem, 3vw, 2.3rem);
   font-weight: 800;
@@ -289,7 +289,7 @@ h1 {
 }
 .card:hover {
   transform: translateY(-6px);
-  border-color: rgba(96, 165, 250, 0.5);
+  border-color: rgba(255, 138, 76, 0.5);
   background: rgba(255,255,255,0.06);
 }
 .card-icon {
@@ -354,7 +354,7 @@ h1 {
   width: 22px; height: 22px;
   display: flex; align-items: center; justify-content: center;
   border-radius: 50%;
-  background: rgba(59,130,246,0.18);
+  background: rgba(240, 86, 43,0.18);
   color: var(--blue-2);
   font-size: 0.78rem;
   font-weight: 700;

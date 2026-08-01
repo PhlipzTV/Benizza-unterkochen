@@ -18,7 +18,7 @@
   // Core: layered wireframe icosahedron
   const coreGeo = new THREE.IcosahedronGeometry(2, 1);
   const coreMat = new THREE.MeshBasicMaterial({
-    color: 0x60a5fa,
+    color: 0xff8a4c,
     wireframe: true,
     transparent: true,
     opacity: 0.55,
@@ -28,7 +28,7 @@
 
   const innerGeo = new THREE.IcosahedronGeometry(1.35, 0);
   const innerMat = new THREE.MeshBasicMaterial({
-    color: 0x22d3ee,
+    color: 0xffb703,
     wireframe: true,
     transparent: true,
     opacity: 0.35,
@@ -49,7 +49,7 @@
   }
   const nodeGeo = new THREE.BufferGeometry();
   nodeGeo.setAttribute("position", new THREE.BufferAttribute(nodePositions, 3));
-  const nodeMat = new THREE.PointsMaterial({ color: 0x9cc4ff, size: 0.06, transparent: true, opacity: 0.9 });
+  const nodeMat = new THREE.PointsMaterial({ color: 0xffc491, size: 0.06, transparent: true, opacity: 0.9 });
   const nodes = new THREE.Points(nodeGeo, nodeMat);
   group.add(nodes);
 
@@ -61,7 +61,7 @@
     arcVerts.push(0, 0, 0, nodePositions[idx * 3], nodePositions[idx * 3 + 1], nodePositions[idx * 3 + 2]);
   }
   arcGeo.setAttribute("position", new THREE.BufferAttribute(new Float32Array(arcVerts), 3));
-  const arcMat = new THREE.LineBasicMaterial({ color: 0x3b82f6, transparent: true, opacity: 0.25 });
+  const arcMat = new THREE.LineBasicMaterial({ color: 0xf0562b, transparent: true, opacity: 0.25 });
   const arcs = new THREE.LineSegments(arcGeo, arcMat);
   group.add(arcs);
 

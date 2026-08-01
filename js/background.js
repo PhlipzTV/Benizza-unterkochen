@@ -26,7 +26,7 @@
   geometry.setAttribute("position", new THREE.BufferAttribute(positions, 3));
 
   const material = new THREE.PointsMaterial({
-    color: 0x5da4ff,
+    color: 0xff9a52,
     size: 0.09,
     transparent: true,
     opacity: 0.75,
@@ -52,7 +52,7 @@
   }
   const lineGeom = new THREE.BufferGeometry();
   lineGeom.setAttribute("position", new THREE.BufferAttribute(new Float32Array(lineVerts), 3));
-  const lineMat = new THREE.LineBasicMaterial({ color: 0x2a52d6, transparent: true, opacity: 0.12 });
+  const lineMat = new THREE.LineBasicMaterial({ color: 0xc8380f, transparent: true, opacity: 0.12 });
   const lines = new THREE.LineSegments(lineGeom, lineMat);
   scene.add(lines);
 
