@@ -7,41 +7,23 @@ if (navToggle && mainNav) {
   navToggle.addEventListener("click", () => {
     const isOpen = mainNav.classList.toggle("is-open");
     navToggle.setAttribute("aria-expanded", String(isOpen));
-    mainNav.style.display = isOpen ? "flex" : "";
-    if (isOpen) {
-      mainNav.style.position = "absolute";
-      mainNav.style.top = "76px";
-      mainNav.style.left = "0";
-      mainNav.style.right = "0";
-      mainNav.style.flexDirection = "column";
-      mainNav.style.padding = "20px 24px";
-      mainNav.style.background = "rgba(5,7,13,0.97)";
-      mainNav.style.borderBottom = "1px solid rgba(255,255,255,0.08)";
-    }
   });
   mainNav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       mainNav.classList.remove("is-open");
-      mainNav.removeAttribute("style");
       navToggle.setAttribute("aria-expanded", "false");
     });
   });
 }
 
-// Reveal-on-scroll for cards, steps, stats
-const revealTargets = document.querySelectorAll(".card, .step, .stat-card, .warum-text, .warum-visual");
+// Reveal-on-scroll for menu cards, timeline steps, review stats
+const revealTargets = document.querySelectorAll(".menu-card, .timeline-step, .bewertungen-stat, .bewertungen-quote");
 if ("IntersectionObserver" in window) {
-  revealTargets.forEach((el) => {
-    el.style.opacity = "0";
-    el.style.transform = "translateY(18px)";
-    el.style.transition = "opacity 0.6s ease, transform 0.6s ease";
-  });
   const io = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.style.opacity = "1";
-          entry.target.style.transform = "translateY(0)";
+          entry.target.classList.add("is-visible");
           io.unobserve(entry.target);
         }
       });
@@ -49,6 +31,8 @@ if ("IntersectionObserver" in window) {
     { threshold: 0.15 }
   );
   revealTargets.forEach((el) => io.observe(el));
+} else {
+  revealTargets.forEach((el) => el.classList.add("is-visible"));
 }
 
 // Contact form (no backend yet — opens a pre-filled email as fallback)

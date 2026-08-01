@@ -25,7 +25,7 @@ Warum sollte man sich für diese Firma entscheiden (Vorteile/USPs)?
 - Frische Zutaten, täglich zubereitet
 - Persönlicher, schneller Service
 
-Ton/Stil: locker, einladend, appetitanregend. Akzentfarbe: Standard-Blau/Cyan des Templates beibehalten (keine Vorgabe vom Kunden).
+Ton/Stil: locker, einladend, appetitanregend. Eigenständiges Gastro-Design (warmes Terrakotta/Creme, Serifen-Headlines, Pizza-Illustration statt Tech-Optik) — bewusst NICHT die AII-Website/Vorlage 1:1 wiederverwendet oder nur umgefärbt, sondern eigenes Layout und eigene Bildsprache für die Branche entwickelt (kein 3D-"Neural Core"-Hero, kein Three.js).
 
 Sonstiges:
 - Ursprünglich war zusätzlich ein Chatbot für Massen-/Vorbestellungen über mehrere Wochen angefragt. Bewusst NICHT umgesetzt: Das Chatbot-Template ist ein reines Claude-API-Chat-Widget ohne Bestell-/Zahlungs-Backend, würde also keine echte Vorbestellfunktion bieten. Nur die Website wurde umgesetzt.
